@@ -1,0 +1,5 @@
+joblib~=1.5.3
+pandas~=3.0.1
+uvicorn~=0.41.0
+fastapi~=0.132.0
+pydantic~=2.12.5
